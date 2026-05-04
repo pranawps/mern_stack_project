@@ -1,0 +1,42 @@
+{
+  "name": "ems-app",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Employee Management System",
+  "main": "src/server.js",
+  "scripts": {
+    "dev:backend": "node src/server.js",
+    "dev:frontend": "vite",
+    "dev": "vite",
+    "start": "node src/server.js",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.7.2",
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "lucide-react": "^1.7.0",
+    "mongoose": "^9.3.0",
+    "morgan": "^1.10.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.26.1",
+    "recharts": "^3.8.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "autoprefixer": "^10.4.19",
+    "eslint": "^9.8.0",
+    "nodemon": "^3.1.14",
+    "postcss": "^8.4.41",
+    "tailwindcss": "^3.4.9",
+    "vite": "^5.4.1"
+  }
+}
